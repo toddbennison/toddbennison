@@ -23,9 +23,25 @@
   src: url("/fonts/inter-v12-latin-600.woff2") format("woff2");
 }
 
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/source-serif-4-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Source Serif 4";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/source-serif-4-latin-500-normal.woff2") format("woff2");
+}
+
 /* Full white, light only. */
 :root {
-  --bg: #fff;
+  --bg: #faf9f6;
   --ink: #262626;
   --strong: #000;
   --muted: #6b6b66;
@@ -605,5 +621,213 @@ a.post-meta:hover {
   .foot-inner {
     flex-wrap: wrap;
     gap: 8px 20px;
+  }
+}
+
+/* Serif for what you read, Inter for what you click. Sizes follow geoffreywoo.com */
+:root {
+  --serif: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+}
+
+.head {
+  height: auto;
+}
+
+.head-inner {
+  grid-template-columns: auto 1fr;
+  height: 76px;
+  border-bottom: 1px solid var(--line);
+}
+
+.head-menu {
+  justify-self: end;
+}
+
+.nav {
+  gap: 28px;
+}
+
+.nav a {
+  font-size: 16px;
+}
+
+.logo,
+.title,
+.post-title,
+.latest-title {
+  font-family: var(--serif);
+  font-weight: 500;
+  color: #1c1c1a;
+}
+
+.logo {
+  font-size: 19px;
+  letter-spacing: -0.2px;
+}
+
+.main {
+  padding-top: 56px;
+}
+
+.title,
+.post-title {
+  font-size: 54px;
+  line-height: 1.1;
+  letter-spacing: -0.9px;
+  text-wrap: balance;
+}
+
+.title {
+  margin: 0;
+}
+
+.post-title {
+  margin-bottom: 0;
+}
+
+/* Name and portrait, then a rule, like his header block */
+.intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 28px;
+  margin-bottom: 36px;
+  border-bottom: 1px solid var(--line);
+}
+
+.portrait {
+  display: block;
+  flex: none;
+  width: 124px;
+  height: 124px;
+  border: 1px solid var(--line);
+}
+
+.content,
+.post-body {
+  font-family: var(--serif);
+  font-size: 22px;
+  line-height: 1.6;
+  color: #1f1f1f;
+  text-wrap: pretty;
+}
+
+.content > * {
+  margin-bottom: 22px;
+}
+
+.content > .links {
+  margin-top: 36px;
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Helvetica,
+    Arial,
+    sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.content > .links a {
+  color: var(--sublink);
+}
+
+.piece-image {
+  margin-top: 36px;
+}
+
+.piece-body {
+  margin-top: 28px;
+}
+
+.post-body > :last-child {
+  margin-bottom: 0;
+}
+
+.details {
+  margin-top: 28px;
+}
+
+.pieces {
+  margin-top: 36px;
+}
+
+@media (max-width: 767px) {
+  .head-inner {
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto;
+    height: 64px;
+    padding: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .logo {
+    grid-column: 1;
+    height: auto;
+    font-size: 18px;
+  }
+
+  .head-menu {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .nav {
+    gap: 20px;
+  }
+
+  .nav a {
+    font-size: 15px;
+  }
+
+  .main {
+    padding-top: 36px;
+  }
+
+  .title,
+  .post-title {
+    font-size: 34px;
+    letter-spacing: -0.6px;
+  }
+
+  .intro .title {
+    font-size: 32px;
+    white-space: nowrap;
+  }
+
+  .portrait {
+    width: 76px;
+    height: 76px;
+  }
+
+  .intro {
+    padding-bottom: 24px;
+    margin-bottom: 28px;
+  }
+
+  .content,
+  .post-body {
+    font-size: 19px;
+  }
+
+  .pieces {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px 16px;
+  }
+
+  .piece-caption {
+    padding-top: 10px;
+  }
+
+  .piece-title {
+    font-size: 14px;
+    line-height: 1.35;
+  }
+
+  .piece-caption .row-meta {
+    font-size: 12px;
   }
 }

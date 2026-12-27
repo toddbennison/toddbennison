@@ -8,7 +8,7 @@
       name="description"
       content="I live in Sydney and co-founded Synora Designs, a web design and media studio working with builders and construction companies across Australia."
     />
-    <meta name="theme-color" content="#FFFFFF" />
+    <meta name="theme-color" content="#FAF9F6" />
     <link rel="canonical" href="https://toddbennison.com/" />
     <meta property="og:site_name" content="Todd Bennison" />
     <meta property="og:type" content="website" />
@@ -23,8 +23,8 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Todd Bennison, Sydney" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" href="/images/ToddB.jpg" type="image/jpeg" />
-    <link rel="apple-touch-icon" href="/images/ToddB.jpg" />
+    <link rel="icon" href="/images/icon-ee9d48b5-48.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/images/icon-ee9d48b5-180.png" />
     <link
       rel="preload"
       href="/fonts/inter-v12-latin-regular.woff2"
@@ -34,7 +34,14 @@
     />
     <link
       rel="preload"
-      href="/fonts/inter-v12-latin-600.woff2"
+      href="/fonts/source-serif-4-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/source-serif-4-latin-500-normal.woff2"
       as="font"
       type="font/woff2"
       crossorigin
@@ -47,7 +54,7 @@
         "@type": "Person",
         "name": "Todd Bennison",
         "url": "https://toddbennison.com/",
-        "image": "https://toddbennison.com/images/ToddB.jpg",
+        "image": "https://toddbennison.com/media/todd-portrait-ee9d48b5-442.jpg",
         "description": "I live in Sydney and co-founded Synora Designs, a web design and media studio working with builders and construction companies across Australia.",
         "jobTitle": "Founder",
         "worksFor": {
@@ -71,7 +78,6 @@
         <nav class="head-menu" aria-label="Primary">
           <ul class="nav">
             <li><a href="/collection/">Collection</a></li>
-            <li><a href="/essays/">Essays</a></li>
           </ul>
         </nav>
       </div>
@@ -79,7 +85,32 @@
 
     <main class="main">
       <article class="article">
-        <h1 class="title">Todd Bennison</h1>
+        <header class="intro">
+          <h1 class="title">Todd Bennison</h1>
+          <picture>
+            <source
+              type="image/avif"
+              srcset="
+                /media/todd-portrait-ee9d48b5-248.avif 248w,
+                /media/todd-portrait-ee9d48b5-442.avif 442w
+              "
+              sizes="124px"
+            />
+            <img
+              class="portrait"
+              src="/media/todd-portrait-ee9d48b5-248.jpg"
+              srcset="
+                /media/todd-portrait-ee9d48b5-248.jpg 248w,
+                /media/todd-portrait-ee9d48b5-442.jpg 442w
+              "
+              sizes="124px"
+              width="124"
+              height="124"
+              alt="Todd Bennison"
+              fetchpriority="high"
+            />
+          </picture>
+        </header>
 
         <div class="content">
           <p>
@@ -92,8 +123,8 @@
             Security and Behaviour at Western Sydney University.
           </p>
           <p>Outside work, I collect watches, antiques and art.</p>
-          <p>
-            <a href="/collection/">Collection</a> · <a href="/essays/">Essays</a> ·
+          <p class="links">
+            <a href="/collection/">Collection</a> ·
             <a href="https://www.instagram.com/toddbennison/">Instagram</a> ·
             <a href="https://www.linkedin.com/in/toddbennison/">LinkedIn</a>
           </p>
